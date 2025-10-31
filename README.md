@@ -1,4 +1,4 @@
-###👋 Hey there, I'm Kgahliso Bojabotseha
+👋 Hey there, I'm Kgahliso Bojabotseha
 
 💡 I’m an emerging Data Analyst who loves turning raw data into powerful insights and stories.
 🎓 I hold a Bachelor of IT in Business Systems, where I developed strong skills in data analysis, visualization, and problem-solving.
