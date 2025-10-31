@@ -1,11 +1,11 @@
-👋 Hey there, I'm Kgahliso Bojabotseha
+# 💫 Hey There, I'm Kgahliso Bojabotseha:
+💡 I’m an emerging Data Analyst who loves turning raw data into powerful insights and stories.<br>🎓 I hold a Bachelor of IT in Business Systems, where I developed strong skills in data analysis, visualization, and problem-solving.<br>📊 Passionate about data-driven decision-making, continuous learning, and exploring tools like Python, Excel, Power BI, and SQL.<br>☁️ Interested in Cloud Data and AI technologies that shape the future of analytics.<br>🚀 “Data is the new oil, and I’m here to refine it!”
 
-💡 I’m an emerging Data Analyst who loves turning raw data into powerful insights and stories.
-🎓 I hold a Bachelor of IT in Business Systems, where I developed strong skills in data analysis, visualization, and problem-solving.
-📊 Passionate about data-driven decision-making, continuous learning, and exploring tools like Python, Excel, Power BI, and SQL.
-☁️ Interested in Cloud Data and AI technologies that shape the future of analytics.
 
-📬 Let’s connect!
-✉️ kgahlisobojabotseha22@gmail.com
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/kgahliso-bojabotseha/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@Kgahli_MB) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kgahlisobojabotseha22@gmail.com) 
 
-🚀 “Data is the new oil, and I’m here to refine it!”
+# 💻 Tech Stack:
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
